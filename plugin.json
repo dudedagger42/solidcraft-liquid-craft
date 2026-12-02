@@ -1,8 +1,8 @@
 {
   "id": "liquid-craft",
   "name": "Liquid Craft",
-  "version": "3.0.5",
-  "description": "Glass panels over the model with lens edges. Pick Liquid Craft or Liquid Craft Dark in Preferences > Appearance, then tick the panel backdrop here and tune it with the sliders. Untick it to turn the glass off.",
+  "version": "3.1.0",
+  "description": "Glass panels with lens edges. Pick Liquid Craft or Liquid Craft Dark in Preferences > Appearance (with any Accent colour there), then tick the panel backdrop here and tune it with the sliders. Untick it to turn the glass off.",
   "updates": {
     "github": "dudedagger42/solidcraft-liquid-craft"
   },
